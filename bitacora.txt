@@ -3,3 +3,4 @@ Fernández Pellón, Sandra
 Paso 1: git clone https...
 Paso 2: Editar documento
 Paso 4: git Branch PrimeraRama, git checkout PrimeraRama
+Paso 6: git Branch SegundaRama, git checkout SegundaRama
