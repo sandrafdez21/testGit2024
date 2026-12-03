@@ -1,0 +1,3 @@
+Paso 22: git push origin master
+Paso 23: git checkout SegundaRama
+Paso 24: touch pasosExtra.txt
