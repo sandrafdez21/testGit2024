@@ -2,3 +2,11 @@ Fernández Pellón, Sandra
 
 Paso 1: git clone https...
 Paso 2: Editar documento
+
+Paso 8: git push origin SegundaRama
+Paso 9: git checkout master
+
+Paso 17: git checkout PrimeraRama
+Paso 18: git merge SegundaRama, se fusiona de forma recursiva. Hay que arreglar conflictos manualmente.
+Paso 19: git checkout master
+Paso 20: git stash apply
